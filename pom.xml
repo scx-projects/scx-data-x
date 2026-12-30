@@ -96,7 +96,7 @@
         <!-- *********************** 以下为依赖包版本 *********************** -->
         <scx-data.version>0.10.0</scx-data.version>
         <scx-object-x.version>0.10.3</scx-object-x.version>
-        <testng.version>7.12.0</testng.version>
+        <testng.version>7.13.0</testng.version>
 
     </properties>
 
